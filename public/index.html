@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spin Workout Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="timer-panel">
+      <h1>Spin Workout</h1>
+      <div id="timer" class="timer">00:00</div>
+      <div id="segment-type" class="segment-type">Ready</div>
+      <div id="next-up" class="next-up"></div>
+      <div class="controls">
+        <button id="start-btn" type="button">Start</button>
+        <button id="pause-btn" type="button" disabled>Pause</button>
+      </div>
+      <div id="total-remaining" class="total-remaining"></div>
+    </section>
+
+    <section class="table-panel">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Segment</th>
+            <th>Duration</th>
+            <th>Starts At</th>
+          </tr>
+        </thead>
+        <tbody id="segments-body"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

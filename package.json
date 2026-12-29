@@ -1,0 +1,10 @@
+{
+  "name": "spin-timer",
+  "version": "1.0.0",
+  "description": "45 minute spin bike workout with countdown timer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
